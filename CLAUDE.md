@@ -1,0 +1,2 @@
+## Project Ideas
+- Building a chatbot that can read large datasets, files, and folders, and answer questions using potential library: Google's LangExtract (https://developers.googleblog.com/en/introducing-langextract-a-gemini-powered-information-extraction-library/)
